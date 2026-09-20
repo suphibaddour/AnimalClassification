@@ -1,0 +1,8 @@
+numpy
+matplotlib
+seaborn
+pillow
+imutils
+scikit-learn
+tf2onnx
+tensorflow
